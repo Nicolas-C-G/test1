@@ -1,0 +1,8 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+# Local editor and OS artifacts
+.DS_Store
+Thumbs.db
+# Add language-specific build outputs and caches when choosing the stack.
