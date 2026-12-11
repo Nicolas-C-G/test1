@@ -6,3 +6,4 @@
 .DS_Store
 Thumbs.db
 # Add language-specific build outputs and caches when choosing the stack.
+/target/

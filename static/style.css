@@ -1,0 +1,17 @@
+:root { font-family: system-ui, sans-serif; color: #182820; background: #f4f6ee; }
+body { margin: 0; }
+header { background: #173b2b; padding: 1.2rem max(1rem, calc((100% - 62rem) / 2)); }
+header a { color: #fff; font-size: 1.3rem; font-weight: 750; white-space: nowrap; }
+main, #message { max-width: 62rem; margin: 2rem auto; padding: 0 1rem; }
+h1 { font-size: clamp(1.8rem, 4vw, 3rem); }
+h2 { font-size: 1.2rem; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+article, .cart { background: #fff; border: 1px solid #cad7ca; border-radius: .7rem; padding: 1rem; }
+.cart { margin-top: 1.5rem; }
+.line { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; padding: .5rem 0; }
+input { width: 3.8rem; padding: .35rem; font: inherit; }
+button { font: inherit; background: #186044; color: #fff; border: 0; border-radius: .4rem; padding: .55rem .85rem; cursor: pointer; margin: .2rem .4rem .2rem 0; }
+button:disabled { background: #56665e; cursor: default; }
+a { color: #17573f; }
+main > a { display: inline-block; margin: 1rem 1rem 0 0; }
+[role="status"] { color: #8a321d; }

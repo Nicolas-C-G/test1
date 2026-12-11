@@ -9,3 +9,5 @@ Covers FR-004 through FR-006, the Khipu behavior of FR-007, and NFR-001.
 5. The return page reads the order state. It can show the payment as pending while Khipu verifies it.
 
 [Khipu v3 reference](https://docs.khipu.com/es/apis/v3/instant-payments/openapi) · [Webhook signature and payload](https://docs.khipu.com/es/payment-solutions/instant-payments/payment-webhook) · [DemoBank test cases](https://docs.khipu.com/es/payment-solutions/instant-payments/khipu-client-test-cases)
+
+The unique checkout attempt reserves the order before provider I/O. The same attempt can retrieve its saved result even when creation is unconfirmed. An early webhook for an unconfirmed order receives a retriable response. A locally stored provider payment ID is required for confirmation. The webhook verifies the literal `timestamp.raw-body` sequence with a Base64 HMAC signature. Delayed signed deliveries are accepted so Khipu can retry. Provider confirmation and the conditional update protect the payment state. Verified standard payments use Khipu's `done` and `normal` fields.
